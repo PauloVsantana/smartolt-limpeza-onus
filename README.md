@@ -1,5 +1,7 @@
 # Limpeza de ONUs na SmartOLT
 
+![Capa do projeto](docs/capa.png)
+
 Ferramenta de linha de comando para encontrar e remover da **SmartOLT** as ONUs que estão há muito tempo em **LOS**, **Power Fail** ou **Offline**: clientes cancelados que nunca foram desprovisionados e ocupam porta PON.
 
 **Segura por padrão:** sem `--excluir` ela só simula e gera o relatório.
